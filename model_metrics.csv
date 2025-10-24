@@ -1,0 +1,4 @@
+model,r2_train,r2_test,rmse_train,rmse_test,mae_train,mae_test
+LinearRegression,0.5279,0.4526,53.5588,53.8534,43.4835,42.7941
+Ridge_alpha1,0.5276,0.4541,53.5751,53.7775,43.4947,42.812
+RandomForest,0.9248,0.4374,21.3716,54.5943,17.3978,44.4154
